@@ -1,0 +1,12 @@
+<DOCYTYPE!HTML>
+<HEAD>
+<STYLE>
+.a=blue
+</style>
+<title> poema </title>
+</head>
+<body>
+<h1>AUSÊNCIA</h1
+<p> Por muito tempo pensei que a ausência é sentir falta.</p>
+<p> e lastimava,ignornate,a falta</p>
+<p>hoje não a lastimo.
